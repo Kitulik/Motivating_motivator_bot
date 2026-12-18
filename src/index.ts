@@ -34,7 +34,7 @@ const app = new App({
     });
 
     app.message('H4CKIT', async ({ message, say }) => {
-        await say(`You figured out the secret password\nHere is a small reward Kitulik's favourite Quote\nBelieve in yourself and all that you are. Know that there is something inside you that is greater than any obstacle.\n~Christian D. Larson`)
+        await say(`You figured out the secret password\nHere is a small reward, Kitulik's favourite Quote:\nBelieve in yourself and all that you are. Know that there is something inside you that is greater than any obstacle.\n~Christian D. Larson`)
     });
 
     app.message('Hello', async ({ message, say, client }) => {
